@@ -1,0 +1,6 @@
+# Local build artifact if produced at backend root
+/server
+**/*.test
+.git
+.env
+*.md
